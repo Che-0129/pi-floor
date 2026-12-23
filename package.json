@@ -1,0 +1,17 @@
+{
+  "name": "pi-floor",
+  "version": "0.1.0",
+  "description": "Append :floor to OpenRouter model IDs before each request",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./pi-floor.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
